@@ -22,8 +22,6 @@ sonrasında **Tkinter GUI** ile kullanıcı arayüzü üzerinden test edilebilir
 ├── lstm_model.pt # Kayıtlı model
 └── inreference.py # GUI ile tahmin
 
-yaml
-Copy code
 
 ---
 
@@ -79,8 +77,6 @@ A simple **Tkinter GUI** is included for easy message testing after training.
 ├── lstm_model.pt # Saved model
 └── inreference.py # GUI prediction app
 
-yaml
-Copy code
 
 ---
 
@@ -105,7 +101,7 @@ Optimizer: Adam
 Metrics: Precision, Recall, F1-score
 
 🖥️ Using the GUI
-bash
+
 Copy code
 python inreference.py
 Type your SMS → click Predict → see result:
